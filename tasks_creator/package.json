@@ -1,0 +1,19 @@
+{
+  "name": "day-compiler",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "plan": "ts-node plan.ts",
+    "watch": "chokidar \"inbox.md\" -c \"npm run plan\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "chokidar-cli": "^3.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "vue": "^3.5.10",
+    "vuetify": "^3.6.11"
+  }
+}
